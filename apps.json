@@ -92,10 +92,10 @@
       "description": "Open-source page layout and publishing, rebuilt in pure Rust.",
       "status": "In development",
       "repo": "storytold/designcraft",
-      "tag": "v0.22.0",
-      "version": "0.22.0",
-      "asset": "designcraft-web-0.22.0.zip",
-      "sha256": "8c7359147ee37299e06c3b3a1bac14bdae28abe1f69f6c0a05522358959ddaa9",
+      "tag": "v0.23.0",
+      "version": "0.23.0",
+      "asset": "designcraft-web-0.23.0.zip",
+      "sha256": "3d00ca5335d5caba4a801e899c62714db619f210a7c3eb3e38bdf6de5a4a1b55",
       "icon": "assets/icons/designcraft.webp",
       "accent": "#7ab51b"
     }
